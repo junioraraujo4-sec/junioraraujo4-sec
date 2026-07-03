@@ -11,7 +11,7 @@ building my skills from the ground up with a clear goal
 ## 🎯 About Me
 
 - 🔐 Focused on: Penetration Testing & SOC Analysis
-- 📚 Currently: TryHackMe Pre-Security + Google Cybersecurity Certificate (Coursera)
+- 📚 Currently: Google Cybersecurity Certificate (Coursera)
 - 🌱 Learning: Networking, Linux, Web Security
 - 🚀 Goal: First cybersecurity job + international remote work
 - 💬 Languages: Portuguese (native) | English (intermediate)
@@ -40,7 +40,7 @@ building my skills from the ground up with a clear goal
 
 - [x] Started cybersecurity studies
 - [x] Created GitHub profile and study repository
-- [ ] Complete TryHackMe Pre-Security
+- [x] Complete Cisco NetAcad Introduction to Cybersecurity 
 - [ ] Complete Google Cybersecurity Certificate
 - [ ] Complete SOC Level 1
 - [ ] Complete Jr Penetration Tester
